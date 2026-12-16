@@ -1,10 +1,11 @@
+
 AI Productivity Toolkit for Job Seekers & Freshers
 
 An AI-powered toolkit that helps freshers get a job faster using Prompt Engineering.
 
-[Python](https://img.shields.io/badge/Python-3.10-blue)
-[Google Colab](https://img.shields.io/badge/Google-Colab-orange)
-[Status](https://img.shields.io/badge/Status-Completed-green)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Google Colab](https://img.shields.io/badge/Google-Colab-orange)
+![Status](https://img.shields.io/badge/Status-Completed-green)
 
 1. Introduction
 
